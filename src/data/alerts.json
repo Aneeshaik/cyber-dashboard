@@ -1,0 +1,5 @@
+[
+  { "message": "Brute force login detected from IP 45.76.190.1", "time": "14:23" },
+  { "message": "Possible malware beacon from host 10.1.3.4", "time": "14:25" },
+  { "message": "Suspicious login from China", "time": "14:27" }
+]

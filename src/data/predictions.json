@@ -1,0 +1,9 @@
+[
+  { "day": "Mon", "value": 5 },
+  { "day": "Tue", "value": 8 },
+  { "day": "Wed", "value": 12 },
+  { "day": "Thu", "value": 20 },
+  { "day": "Fri", "value": 18 },
+  { "day": "Sat", "value": 10 },
+  { "day": "Sun", "value": 7 }
+]

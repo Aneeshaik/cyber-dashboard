@@ -1,0 +1,5 @@
+[
+  { "ip": "192.168.0.12", "activity": "Login spike", "status": "Suspicious" },
+  { "ip": "10.0.0.7", "activity": "VPN bypass attempt", "status": "Critical" },
+  { "ip": "172.16.5.2", "activity": "Frequent port scans", "status": "High" }
+]
